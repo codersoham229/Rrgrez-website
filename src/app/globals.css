@@ -1,26 +1,76 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-cream: #fff8ed;
+  --color-sand: #f6ebe0;
+  --color-ink: #292522;
+  --color-muted: #5d544d;
+  --color-teal: #174f50;
+  --color-coral: #f07862;
+  --color-mustard: #f2bd4b;
+  --color-pink: #e9a5b5;
+  --font-fraunces: "Fraunces Variable", Georgia, serif;
+  --font-jakarta: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-cream: var(--color-cream);
+  --color-sand: var(--color-sand);
+  --color-ink: var(--color-ink);
+  --color-muted: var(--color-muted);
+  --color-teal: var(--color-teal);
+  --color-coral: var(--color-coral);
+  --color-mustard: var(--color-mustard);
+  --color-pink: var(--color-pink);
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces Variable", Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Subtle Indian block-print scalloped border pattern */
+.rangrez-scallop-border {
+  background-image: radial-gradient(circle at 12px 0, transparent 7px, #174f50 7.5px);
+  background-size: 24px 12px;
+  background-repeat: repeat-x;
+}
+
+/* Warm artisanal dot texture */
+.rangrez-dot-grid {
+  background-image: radial-gradient(rgba(41, 37, 34, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Custom subtle scrollbar for drawers */
+.rangrez-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.rangrez-scroll::-webkit-scrollbar-track {
+  background: #f6ebe0;
+}
+.rangrez-scroll::-webkit-scrollbar-thumb {
+  background: rgba(23, 79, 80, 0.35);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
