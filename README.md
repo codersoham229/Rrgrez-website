@@ -1,6 +1,6 @@
 # Rangrez Gifts — Indian Gifting & Lifestyle E-commerce Demo
 
-Concept storefront project by **Smritora** built with Next.js (App Router), TypeScript, and Tailwind CSS.
+Concept storefront project by **soham** built with Next.js (App Router), TypeScript, and Tailwind CSS.
 
 ## Editing Demo Catalog Data
 
